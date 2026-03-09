@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculadora</title>
+<style>
+body{
+font-family: Arial;
+text-align: center;
+margin-top: 50px;
+}
+
+input, button{
+padding:10px;
+margin:5px;
+font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Calculadora</h1>
+
+<input id="num1" placeholder="Número 1">
+<input id="num2" placeholder="Número 2">
+<br>
+
+<button onclick="somar()">+</button>
+<button onclick="sub()">-</button>
+<button onclick="mult()">*</button>
+<button onclick="div()">/</button>
+
+<h2 id="resultado"></h2>
+
+<h3>Raiz</h3>
+
+<input id="numero" placeholder="Número">
+<input id="raiz" placeholder="Raiz (2-50)">
+<button onclick="calcularRaiz()">Calcular Raiz</button>
+
+<script>
+
+function somar(){
+let a = Number(num1.value)
+let b = Number(num2.value)
+resultado.innerText = a + b
+}
+
+function sub(){
+let a = Number(num1.value)
+let b = Number(num2.value)
+resultado.innerText = a - b
+}
+
+function mult(){
+let a = Number(num1.value)
+let b = Number(num2.value)
+resultado.innerText = a * b
+}
+
+function div(){
+let a = Number(num1.value)
+let b = Number(num2.value)
+resultado.innerText = a / b
+}
+
+function calcularRaiz(){
+let n = Number(numero.value)
+let r = Number(raiz.value)
+
+resultado.innerText = Math.pow(n, 1/r)
+}
+
+</script>
+
+</body>
+</html>
